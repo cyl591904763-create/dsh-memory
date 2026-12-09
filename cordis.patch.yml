@@ -1,0 +1,7 @@
+# dsh-memory —— 本地长期记忆与用户画像的挂载声明。
+#
+# 安装后由 profile 的 bundle 选择挂上这一行；存储与面板都在本机。
+- insert:
+    - id: dsh-memory
+      name: '@local/dsh-memory'
+      config: {}

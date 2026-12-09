@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-memory",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "本地长期记忆与用户画像：跨会话积累用户的性格、偏好、边界与项目背景，并在左侧栏查看和编辑。",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "long-term-memory",
+    "user-profile"
+  ],
+  "engines": {
+    "dsh": "^0.2.3-alpha.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
