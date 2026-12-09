@@ -10,12 +10,12 @@ DeepSeek Harness / DSHM 端侧（HarmonyOS）与桌面 profile 均可使用。
 ## 安装
 
 **DSHM（鸿蒙端侧）**：设置 → 插件 → 安装插件，填
-`github:owner/repo`（或 GitHub 仓库页面地址），重启应用后生效。
+`github:cyl591904763-create/dsh-memory`（或 GitHub 仓库页面地址），重启应用后生效。
 
 **dsh 命令行（桌面 / Web profile）**：
 
 ```sh
-dsh plugin --profile <profile> add github:owner/repo
+dsh plugin --profile <profile> add github:cyl591904763-create/dsh-memory
 ```
 
 安装后，左侧栏底部会出现「记忆」按钮；新会话的系统提示里会带上已有记忆与沉淀纪律。

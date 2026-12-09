@@ -5,6 +5,14 @@
   "type": "module",
   "description": "本地长期记忆与用户画像：跨会话积累用户的性格、偏好、边界与项目背景，并在左侧栏查看和编辑。",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyl591904763-create/dsh-memory.git"
+  },
+  "homepage": "https://github.com/cyl591904763-create/dsh-memory#readme",
+  "bugs": {
+    "url": "https://github.com/cyl591904763-create/dsh-memory/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
